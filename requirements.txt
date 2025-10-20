@@ -1,0 +1,17 @@
+# Core Libraries
+numpy
+pandas
+scikit-learn
+
+# Constraint Satisfaction / Optimization
+ortools
+
+# Agent / Reinforcement Learning
+gymnasium
+
+# Plotting and Visualization
+matplotlib
+seaborn
+
+# Utilities
+tqdm
